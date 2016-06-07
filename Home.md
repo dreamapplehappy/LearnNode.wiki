@@ -8,3 +8,4 @@ Welcome to the LearnNode wiki!
 + [如何学习nodejs?](https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E5%AD%A6%E4%B9%A0nodejs)
 + [和《深入浅出Node.js》作者朴灵一起聊聊Node.js](http://teahour.fm/2014/02/24/first-nodejs.html)
 + [Get Start with Node.js](http://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js)
++ [**Node.js Tutorials: From Zero to Hero with Nodejs**](https://www.youtube.com/watch?v=czmulJ9NBP0)
